@@ -100,7 +100,7 @@
     "4": EN ? "Volunteer platform" : "ボランティア基盤づくり",
     "5": EN ? "Other" : "その他",
   };
-  const AREA_EN = { "能登": "Noto", "熊本": "Kumamoto", "岩手": "Iwate", "広報": "Outreach" };
+  const AREA_EN = { "能登": "Noto", "熊本": "Kumamoto", "岩手": "Iwate", "氷見": "Himi", "広報": "Outreach" };
   const T = {
     all: EN ? "All" : "すべて",
     recent: EN ? "Last 3 months" : "直近3ヶ月",
