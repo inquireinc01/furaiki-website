@@ -34,7 +34,7 @@ CROPS = {
     #   背景は無地の明るいグレーなので、最上段の色を引き伸ばすだけで自然につながる。
     "fujinami-tatsumi.jpg": (0.50, 0.0, 1.0, 0.10),
     "mukoyama-masatoshi.jpg": (0.50, 0.27, 0.58),
-    "horikoshi-masaki.jpg": (0.47, 0.30, 0.62),
+    "horikoshi-masaki.jpg": (0.50, 0.30, 0.62),
 }
 
 
