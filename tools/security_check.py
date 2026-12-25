@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ALLOWED_SCRIPT_HOSTS = {"www.googletagmanager.com"}
 ALLOWED_FRAME_HOSTS = {"www.youtube.com", "www.youtube-nocookie.com"}
 # 寄付・LINEの導線。書き換えられると寄付金の詐取に直結するので固定値と照合する
-DONATE_URL = "https://congrant.com/project/furaiki/22163"
+DONATE_URL = "https://congrant.com/project/furaikiproject/26191"
 LINE_URL = "https://lin.ee/nkWK6v7"
 CUSTOM_DOMAIN = "www.furaiki.org"
 ALLOWED_PDFS = {"documents/定款.pdf"}

@@ -21,7 +21,7 @@ V = "20261109a"                        # CSS/JS のキャッシュバスト用�
 GA4_ID = "G-53J7NCFSF3"                   # Googleアナリティクス4 測定ID。空にするとGA4タグを出力しない。
 OG_IMAGE = SITE + "/images/mascot.png"
 
-DONATE_URL = "https://congrant.com/project/furaiki/22163"
+DONATE_URL = "https://congrant.com/project/furaikiproject/26191"
 LINE_URL = "https://lin.ee/nkWK6v7"
 YOUTUBE_URL = "https://www.youtube.com/@FURAIKIProject"
 OLD_SITE_URL = "https://furaiki.jimdofree.com/"
